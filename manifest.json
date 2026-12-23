@@ -7,12 +7,12 @@
       "version": "2.0.0",
       "tag": "v2.0.0",
       "asset": "Folio_2.0.0_x64-setup.exe",
-      "size": 25214912,
-      "sha256": "05b6b455fa03392647a4febd52ab8682db9618e5f7254d07423f93e20a05b24f",
+      "size": 25209543,
+      "sha256": "bcc0dca3a34b81352feffce47491f5023a555789db09d449965f6c0e59f5b0a9",
       "published_at": "2026-12-23",
       "notes": ""
     }
   },
   "schema": 1,
-  "updated_at": "2026-12-23 07:50:45"
+  "updated_at": "2026-12-23 07:57:39"
 }

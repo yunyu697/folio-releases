@@ -1,0 +1,18 @@
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+  "status": "404",
+  "channels": {
+    "stable": {
+      "version": "2.0.0",
+      "tag": "v2.0.0",
+      "asset": "Folio_2.0.0_x64-setup.exe",
+      "size": 25224436,
+      "sha256": "7defb2c5df75ac35ede66d46ab8b976df947020871a8c489412c86aafb6a8e91",
+      "published_at": "2026-12-23",
+      "notes": ""
+    }
+  },
+  "schema": 1,
+  "updated_at": "2026-12-23 07:42:57"
+}

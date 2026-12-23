@@ -4,15 +4,15 @@
   "status": "404",
   "channels": {
     "stable": {
-      "version": "2.0.0",
-      "tag": "v2.0.0",
-      "asset": "Folio_2.0.0_x64-setup.exe",
-      "size": 25212525,
-      "sha256": "556c566776d0a97424335b890d46ae4dca16b76b3359027c2003b10ace3f73db",
+      "version": "2.0.1",
+      "tag": "v2.0.1",
+      "asset": "Folio_2.0.1_x64-setup.exe",
+      "size": 25214015,
+      "sha256": "7dec0bd4f0b1bca88e49d1573f3443e94119a6d770b684aed5c21f4116f4efde",
       "published_at": "2026-12-23",
       "notes": ""
     }
   },
   "schema": 1,
-  "updated_at": "2026-12-23 08:13:33"
+  "updated_at": "2026-12-23 08:29:34"
 }

@@ -1,7 +1,5 @@
 {
-  "message": "Not Found",
-  "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
-  "status": "404",
+  "schema": 1,
   "channels": {
     "stable": {
       "version": "2.0.1",
@@ -13,6 +11,5 @@
       "notes": ""
     }
   },
-  "schema": 1,
-  "updated_at": "2026-12-23 08:29:34"
+  "updated_at": "2026-12-23 08:29:56"
 }

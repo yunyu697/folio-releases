@@ -2,14 +2,14 @@
   "schema": 1,
   "channels": {
     "stable": {
-      "version": "2.3.4",
-      "tag": "v2.3.4",
-      "asset": "Folio_2.3.4_x64-setup.exe",
-      "size": 36841983,
-      "sha256": "1c4fe532bf4d5f391e1116dd96edf2e09839244dc1314e092368eaf43c1d4a18",
-      "published_at": "2026-12-27",
+      "version": "2.3.5",
+      "tag": "v2.3.5",
+      "asset": "Folio_2.3.5_x64-setup.exe",
+      "size": 36839802,
+      "sha256": "41e124a0d59d30e3e20cc5f5aa22ccac04629fdd0b2e6c915a233f0b235ce9a1",
+      "published_at": "2026-12-29",
       "notes": ""
     }
   },
-  "updated_at": "2026-12-27 05:37:55"
+  "updated_at": "2026-12-29 02:06:32"
 }
